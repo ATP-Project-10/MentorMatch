@@ -1,0 +1,71 @@
+#### DATABASE FOR MENTORMATCH ####
+
+
+Database = {
+            "Mentors": [
+                        {"id":"M001", "name":"A", "skills":["Finance", "SQL", "Statistics"], "experience": 8, "ratings": [4, 5, 3, 4, 5], "capacity": 3, "slots":[]}, 
+                        {"id":"M002", "name":"B", "skills":["ML", "SQL", "Python"], "experience": 6, "ratings": [4, 5, 2, 5, 5], "capacity": 3, "slots":[]},
+                        {"id":"M003", "name":"C", "skills":["Economics", "Python", "Statistics"], "experience": 10, "ratings": [5, 5, 2, 5, 3], "capacity": 3, "slots":[]},
+                        {"id":"M004", "name":"D", "skills":["Finance", "Research", "ML"], "experience": 5, "ratings": [5, 4, 5, 5, 5], "capacity": 3, "slots":[]},
+                        {"id":"M005", "name":"E", "skills":["Research", "Economics", "SQL"], "experience": 9, "ratings": [5, 4, 2, 5, 4], "capacity": 3, "slots":[]}
+                       ],
+
+            "Mentees": [
+                         {'id': 'UG26001',
+                          'name': 'Aakash Raut',
+                          'skills': ['Python', 'ML'],
+                          'slots': []},
+                         {'id': 'UG26002',
+                          'name': 'Vihaan Dev Burman',
+                          'skills': ['Finance', 'Economics'],
+                          'slots': []},
+                         {'id': 'UG26003',
+                          'name': 'Keshav Taneja',
+                          'skills': ['Python', 'SQL'],
+                          'slots': []},
+                         {'id': 'UG26004',
+                          'name': 'Aditya Gaikwad',
+                          'skills': ['Statistics', 'Research'],
+                          'slots': []},
+                         {'id': 'UG26005',
+                          'name': 'Uppu Gautam Sathvik',
+                          'skills': ['ML', 'Research'],
+                          'slots': []},
+                         {'id': 'UG26006',
+                          'name': 'Rulon Menezes',
+                          'skills': ['Economics', 'Excel'],
+                          'slots': []},
+                         {'id': 'UG26007',
+                          'name': 'Eklavya Katiyar',
+                          'skills': ['Python', 'Statistics'],
+                          'slots': []},
+                         {'id': 'UG26008',
+                          'name': 'Anik Biswas',
+                          'skills': ['Finance', 'Research'],
+                          'slots': []},
+                         {'id': 'UG26009',
+                          'name': 'Nathuram Godse',
+                          'skills': ['SQL', 'ML'],
+                          'slots': []},
+                         {'id': 'UG26010',
+                          'name': 'Mohandas Karamchand Gandhi',
+                          'skills': ['Graphic Design'],
+                          'slots': []},
+                       ],
+
+            "Skills" : ["Python", "ML", "Finance", "Economics", "SQL", "Statistics", "Research"],
+  
+            "Slots" : {
+                        "MON_14":["MON_14_MORN", "MON_14_EVEN"], 
+                        "TUE_15":["TUE_15_MORN", "TUE_15_EVEN"], 
+                        "WED_16":["WED_16_MORN", "WED_16_EVEN"], 
+                        "THU_14":["THU_14_MORN", "THU_14_EVEN"], 
+                        "FRI_16":["FRI_16_MORN", "FRI_16_EVEN"]
+                      },
+
+            "Bookings": []
+            
+            }
+
+
+
