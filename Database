@@ -3,11 +3,11 @@
 
 Database = {
             "Mentors": [
-                        {"id":"M001", "name":"A", "skills":["Finance", "SQL", "Statistics"], "experience": 8, "ratings": [4, 5, 3, 4, 5], "capacity": 3, "slots":[]}, 
-                        {"id":"M002", "name":"B", "skills":["ML", "SQL", "Python"], "experience": 6, "ratings": [4, 5, 2, 5, 5], "capacity": 3, "slots":[]},
-                        {"id":"M003", "name":"C", "skills":["Economics", "Python", "Statistics"], "experience": 10, "ratings": [5, 5, 2, 5, 3], "capacity": 3, "slots":[]},
-                        {"id":"M004", "name":"D", "skills":["Finance", "Research", "ML"], "experience": 5, "ratings": [5, 4, 5, 5, 5], "capacity": 3, "slots":[]},
-                        {"id":"M005", "name":"E", "skills":["Research", "Economics", "SQL"], "experience": 9, "ratings": [5, 4, 2, 5, 4], "capacity": 3, "slots":[]}
+                        {"id":"M001", "name":"Chadji P.T.", "skills":["Finance", "SQL", "Statistics"], "experience": 8, "ratings": [4, 5, 3, 4, 5], "capacity": 3, "slots":[]}, 
+                        {"id":"M002", "name":"Jeetiye Seekhs", "skills":["ML", "SQL", "Python"], "experience": 6, "ratings": [4, 5, 2, 5, 5], "capacity": 3, "slots":[]},
+                        {"id":"M003", "name":"Lee-kee bhatt", "skills":["Economics", "Python", "Statistics"], "experience": 10, "ratings": [5, 5, 2, 5, 3], "capacity": 3, "slots":[]},
+                        {"id":"M004", "name":"Sukhdeep Aundhiznats", "skills":["Finance", "Research", "ML"], "experience": 5, "ratings": [5, 4, 5, 5, 5], "capacity": 3, "slots":[]},
+                        {"id":"M005", "name":"Ben Dover", "skills":["Research", "Economics", "SQL"], "experience": 9, "ratings": [5, 4, 2, 5, 4], "capacity": 3, "slots":[]}
                        ],
 
             "Mentees": [
@@ -66,6 +66,3 @@ Database = {
             "Bookings": []
             
             }
-
-
-
